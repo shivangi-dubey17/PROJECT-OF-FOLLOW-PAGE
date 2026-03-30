@@ -1,0 +1,83 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+}
+
+body {
+    background-color: palevioletred;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#main {
+    width: 25%;
+    height: 70%;
+    border-radius: 10px;
+    background-color: aqua;
+    text-align: center;
+}
+
+#imgpage {
+    margin: 15px 28px;
+    width: 85%;
+    height: 55%;
+    background-color: aliceblue;
+    border-radius: 5px;
+}
+
+#imgpage img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+#main h1 {
+    font-size: 30px;
+    margin: 10px 0px;
+    color: rgb(130, 10, 243);
+    color: rgb(241, 244, 244);
+}
+
+#main h5 {
+    font-size: 25px;
+    color: white;
+    margin: 25px 0px;
+}
+
+
+#main button {
+    gap: 5px;
+    margin: 5px;
+    color: white;
+    background-color: rgb(39, 39, 154);
+    padding: 8px 20px;
+    font-size: 0.9rem;
+    font-weight: 400px;
+    border-radius: 20px;
+}
+
+#btn_container #remove {
+    background-color: cadetblue;
+    color: black;
+}
+
+h1 {
+    position: relative;
+}
+
+h1::before {
+    content: "SHIVANGI";
+    position: absolute;
+    top: -3px;
+    -webkit-text-stroke: 2px red;
+
+}
